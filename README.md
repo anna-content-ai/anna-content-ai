@@ -1,87 +1,69 @@
+<a href="https://anna-content-ai.github.io/anna-content-ai/"><img src="og-image.png" alt="Anna Ziółkowska – Content Marketing & AI Specialist. Lepszy content z AI." width="100%"></a>
+
 # Anna Ziółkowska
 
-**Content Marketing & AI-Assisted Content Specialist | Warsaw, Poland**
+**Content Marketing & AI Specialist · koordynacja projektów komunikacyjnych · Warszawa**
 
-Analizuję treści w sieci i poprawiam to, co nie działa. Mam ponad 9 lat doświadczenia w marketingu i social mediach, warsztat UX/UI oraz ukończone studia podyplomowe z AI i automatyzacji w marketingu na SGH.
+Od ponad 9 lat prowadzę komunikację marek B2B i B2C: od strategii treści, przez kampanie i e-mail marketing, po targi i wydarzenia. Koordynuję agencje, twórców i partnerów tak, żeby materiały powstawały na czas, w budżecie i zgodnie z marką. AI przyspiesza mi research i produkcję treści, a fakty i decyzję o publikacji zostawiam człowiekowi.
 
-Łączę strategię treści, osąd redakcyjny i praktyczne workflow z AI. Najbardziej interesuje mnie to, jak AI przyspiesza research, produkcję, edycję i kontrolę jakości, a jednocześnie nie zdejmuje odpowiedzialności z człowieka.
+**[Portfolio](https://anna-content-ai.github.io/anna-content-ai/)** · **[Portfolio (EN)](https://anna-content-ai.github.io/anna-content-ai/en/)** · **[LinkedIn](https://www.linkedin.com/in/anna-ziolkowska-ai)** · **[aiprosciej@gmail.com](mailto:aiprosciej@gmail.com)**
 
-> **Zacznij tutaj:** przejrzyj **Featured work** poniżej. Każdy projekt pokazuje inny fragment mojego workflow: od promptów, przez ocenę treści generowanych przez AI, po prototyp interfejsu i audio.
+---
 
-## Co robię
+## Zarządzanie projektami
 
-- Strategia treści i planowanie redakcyjne
-- Content z pomocą AI: briefy, drafty, edycja, fact-checking
-- Ocena jakości treści generowanych przez AI
-- UX writing i architektura informacji
-- Repurposing treści między kanałami
-- SEO i publikacja na WordPressie
-- Projektowanie promptów i powtarzalnych workflow
+Na co dzień prowadzę kilka projektów komunikacyjnych równolegle i odpowiadam za to, żeby wiele osób z różnych firm dowiozło jeden spójny efekt.
 
-## Featured work
+| Obszar | Co robię |
+|---|---|
+| **Koordynacja wykonawców** | Prowadzę współpracę z agencją social media, grafikami, twórcami video, tłumaczami i partnerami zewnętrznymi: briefy, feedback, kontrola jakości i akceptacja materiałów przed publikacją. |
+| **Planowanie i harmonogramy** | Układam harmonogramy publikacji i kampanii w kilku kanałach (Facebook, Instagram, YouTube, TikTok, LinkedIn) i pilnuję terminów. |
+| **Budżet i decyzje** | Zarządzam budżetem współpracy z agencją i decyduję o działaniach dodatkowych. |
+| **Praca międzyzespołowa** | Planuję i realizuję komunikację produktową razem z Product Managerami, trade marketingiem i zespołami rynków zagranicznych. |
+| **Wydarzenia** | Koordynuję komunikację targów branżowych, konferencji i wydarzeń firmowych we współpracy z organizatorami, dostawcami i partnerami. |
+| **Programy i kampanie** | Prowadzę programy ambasadorskie, konkursy i działania angażujące społeczność marki. |
+| **Projekty video** | Prowadzę materiały video od koncepcji i scenariusza po publikację, w tym akceptację scenariuszy z kierownikiem projektu po stronie agencji. |
+| **Wdrażanie zmian** | Wprowadzam narzędzia AI w zespole i prowadzę warsztaty z ich praktycznego wykorzystania. |
+| **Analiza i rekomendacje** | Monitoruję wyniki, trendy i konkurencję, a na tej podstawie przygotowuję rekomendacje kolejnych formatów i kierunków działań. |
+
+**Jak prowadzę projekt:** cel i brief → harmonogram i podział zadań → koordynacja wykonawców → kontrola jakości → akceptacja → publikacja → analiza wyników i rekomendacje na kolejny etap.
+
+**Narzędzia:** Asana, Trello, Notion, Google Workspace, Microsoft Teams, Microsoft Office.
+**Szkolenie:** ABC zarządzania projektami IT (PARP, 2024).
+
+## Wybrane projekty
 
 | Projekt | Co pokazuje |
 |---|---|
-| [Odetchnij Teraz – prototyp aplikacji well-being](https://github.com/anna-content-ai/odetchnij-teraz) | Projekt zespołowy SGH: projekt interfejsu z pomocą AI (vibe coding), UX writing, architekturę informacji, heurystyki Nielsena, dostępność i priorytetyzację MVP |
-| [AI Prompt Library](https://github.com/anna-content-ai/AI-Prompt-Library) | Sprawdzone prompty i udokumentowane workflow do contentu, edycji, researchu i QA, a cztery z nich także jako gotowe Claude Skills (SKILL.md) |
-| [AI Content Review – landing page SaaS i UX writing](https://github.com/anna-content-ai/AI-Prompt-Library/blob/main/case-studies/ai-content-review-example.md) | Redakcyjną weryfikację treści, wykrywanie nieprawdziwych twierdzeń i bezpieczniejszy copy w interfejsie |
-| [ChatGPT vs Claude – porównanie w review treści](https://github.com/anna-content-ai/AI-Prompt-Library/blob/main/case-studies/chatgpt-vs-claude-content-review.md) | Ocenę wyników modeli, testy promptów, ostrożność faktograficzną i decyzje redakcyjne po stronie człowieka |
-| [Repurposing newslettera – AI Prościej](https://github.com/anna-content-ai/AI-Prompt-Library/blob/main/case-studies/newsletter-content-repurposing-example.md) | Adaptację jednego źródła edukacyjnego na LinkedIn, Instagram, e-mail i krótkie wideo |
-| [Badanie podszywania się pod markę lotniczą – LOT](https://github.com/anna-content-ai/AI-Prompt-Library/blob/main/case-studies/airline-brand-impersonation-research-example.md) | Weryfikację źródeł, ocenę dowodów wobec twierdzeń, komunikację ryzyka i odpowiedzialny research z AI |
+| [Analiza kanału marki budowlanej](https://anna-content-ai.github.io/anna-content-ai/case-studies/social-media-producent-materialow.html) | Koordynacja pracy agencji po stronie marki, analiza 90 dni danych i plan testów na kolejny okres |
+| [Odetchnij Teraz](https://github.com/anna-content-ai/odetchnij-teraz) | Projekt zespołowy na SGH: przepływy, interfejs i UX writing w Figma Make, przeglądy heurystyczne, dostępność i priorytety MVP |
+| [AI Prompt Library](https://github.com/anna-content-ai/AI-Prompt-Library) | Udokumentowane prompty i workflow do researchu, edycji, fact-checkingu i repurposingu, w tym 4 gotowe Claude Skills |
+| [Analiza treści na www](https://anna-content-ai.github.io/anna-content-ai/case-studies/analiza-tresci-www.html) | Przegląd tekstu strony: obietnice bez pokrycia, niejasne przyciski i porównanie ChatGPT z Claude |
+| [Repurposing newslettera](https://github.com/anna-content-ai/AI-Prompt-Library/blob/main/case-studies/newsletter-content-repurposing-example.md) | Jedno źródło przerobione na LinkedIn, Instagram, e-mail i krótkie wideo |
+| [Podszywanie się pod markę lotniczą](https://github.com/anna-content-ai/AI-Prompt-Library/blob/main/case-studies/airline-brand-impersonation-research-example.md) | Praca dyplomowa: weryfikacja źródeł, ocena dowodów i komunikacja ryzyka |
 
 ## Jak pracuję z AI
 
-AI wspiera proces contentowy i projektowy, ale nie zastępuje osądu człowieka. Każdy wynik AI przechodzi przegląd przed publikacją.
+AI robi szkice i analizę, a ja edytuję, sprawdzam fakty i podejmuję decyzję o publikacji.
 
-**Content:** Research → Brief → Prompt → Draft → Edycja przez człowieka → Fact-checking → Adaptacja do kanału → Publikacja
+**Treści:** research → brief → prompt → szkic → edycja → fact-checking → adaptacja do kanału → publikacja
+**Prototypy:** koncept → prototyp z promptów → przegląd UX → heurystyki → dostępność → poprawki → akceptacja
 
-**Prototypy interfejsów:** Koncept → Prototyp z promptów → Przegląd UX → Ewaluacja heurystyczna → Sprawdzenie dostępności → Poprawki → Akceptacja człowieka
+## Kompetencje
 
-**Audio:** Temat → Scenariusz → Wybór głosu → Lektor w ElevenLabs → Montaż wideo → Publikacja na YouTube
+- **Projekty i koordynacja:** harmonogramy, briefy, praca z agencjami i partnerami, budżet, wydarzenia
+- **Treści i marketing:** strategia treści, copy w social mediach, kampanie, e-mail marketing, SEO i WordPress
+- **AI:** Claude Skills i prompty, fact-checking, wdrażanie AI w zespole, warsztaty
+- **UX:** UX writing, projektowanie interfejsów, heurystyki Nielsena, dostępność
 
-Używam głównie ChatGPT, Claude, NotebookLM, Figma Make i ElevenLabs, żeby:
+**Narzędzia:** ChatGPT, Claude, NotebookLM · Meta Business Suite, Meta Ads · Google Analytics 4, Google Trends · FreshMail, GetResponse · Figma, Canva, CapCut, Adobe Photoshop, Illustrator, InDesign
 
-- porządkować research i materiały źródłowe,
-- tworzyć struktury treści i pierwsze drafty,
-- sprawdzać klarowność, dokładność i spójność,
-- dopasowywać materiały do odbiorców i kanałów,
-- porównywać alternatywne wersje i podejścia redakcyjne,
-- wyłapywać nieprawdziwe twierdzenia i luki w informacjach,
-- prototypować i poprawiać przepływy w interfejsie,
-- tworzyć i testować narrację AI do wideo,
-- dokumentować powtarzalne procesy contentowe.
+## Wykształcenie
 
-## Narzędzia
-
-| Obszar | Narzędzia |
-|---|---|
-| **AI i research** | ChatGPT, Claude, NotebookLM |
-| **Redakcja i tłumaczenia** | DeepL |
-| **Publikacja i e-mail** | WordPress, GetResponse |
-| **Grafika i ilustracja** | Figma, Figma Make, Canva, Adobe InDesign, Adobe Illustrator, Adobe Photoshop, Procreate |
-| **Wideo i audio** | CapCut, ElevenLabs |
-| **Analityka** | Google Analytics 4, Google Trends |
-| **Social media** | Meta Business Suite, LinkedIn, TikTok, YouTube |
-| **Zarządzanie projektami** | Microsoft Teams, Trello, Asana, Notion, Google Workspace |
-| **Operacje marketingowe** | Microsoft Office |
-
-## Aktualne projekty
-
-**Odetchnij Teraz.** Ewoluujący koncept UX/UI i interaktywny prototyp aplikacji well-being, stworzony jako zadanie zespołowe na studiach podyplomowych *Artificial Intelligence and Automation in Marketing* w SGH. Przełożyłam koncept zespołu na interfejsy z pomocą AI w Figma Make. Zaprojektowałam i dopracowałam kluczowe przepływy: onboarding, home, ćwiczenia oddechowe, ekran ukończenia, nawyki i postępy. Pracowałam nad architekturą informacji, UX writingiem, heurystykami Nielsena, ograniczeniem obciążenia poznawczego i dostępnością.
-
-**Głębsze spojrzenie.** Osobisty projekt na YouTube o tematach refleksyjnych i inspirowanych psychologią. Pisałam scenariusze i tworzyłam lektor w ElevenLabs. Testowałam dobór głosu, styl narracji i adaptację tekstu na wideo przed publikacją.
-
-**AI Prościej.** Koncept edukacyjny o tym, jak AI i jego workflow można zrozumieć i wykorzystać w codziennym marketingu i pracy biurowej.
-
-**Badanie podszywania się pod markę lotniczą (praca podyplomowa).** Projekt łączący marketing, AI i cyberbezpieczeństwo. Dotyczy wykrywania fałszywych promocji i treści podszywających się pod marki linii lotniczych.
-
-**Portfolio wizualne.** Strona prezentująca wybrane treści, social media, workflow AI, projekty produktowe i badawcze jest w przygotowaniu.
+- **SGH:** studia podyplomowe „Sztuczna Inteligencja i Automatyzacja w Marketingu” (2025–2026)
+- **Akademia UXUI:** Full Stack UXUI Designer (2022–2023)
+- **Certyfikaty:** Google Analytics (2026), HubSpot Email Marketing
 
 ## Kontakt
 
-- **LinkedIn:** [Anna Ziółkowska](https://www.linkedin.com/in/anna-ziolkowska-ai)
-- **E-mail:** [aiprosciej@gmail.com](mailto:aiprosciej@gmail.com)
-- **Projekt produktowy:** [Odetchnij Teraz](https://github.com/anna-content-ai/odetchnij-teraz)
-- **Prompty i case studies:** [AI Prompt Library](https://github.com/anna-content-ai/AI-Prompt-Library)
-- **YouTube:** [Głębsze spojrzenie](https://youtube.com/@glebszespojrzenie?si=KfI-xTDSroXdaqHP)
-- **Strona portfolio:** w przygotowaniu
+[LinkedIn](https://www.linkedin.com/in/anna-ziolkowska-ai) · [aiprosciej@gmail.com](mailto:aiprosciej@gmail.com) · [Portfolio](https://anna-content-ai.github.io/anna-content-ai/)
